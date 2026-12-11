@@ -1,2 +1,2 @@
 # radio-tower-models
-GLB files for £D models of radio towers
+GLB files for 3D models of radio towers
